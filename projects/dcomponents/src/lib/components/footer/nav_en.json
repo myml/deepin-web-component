@@ -25,6 +25,10 @@
       "title": "Communities",
       "links": [
         {
+          "text": "Europe",
+          "url": "https://www.deepineurope.org/"
+        },
+        {
           "text": "Spanish",
           "url": "https://deepinenespañol.org/"
         },

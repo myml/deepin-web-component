@@ -25,6 +25,10 @@
       "title": "海外社区",
       "links": [
         {
+          "text": "欧洲",
+          "url": "https://www.deepineurope.org/"
+        },
+        {
           "text": "西班牙语",
           "url": "https://deepinenespañol.org/"
         },
